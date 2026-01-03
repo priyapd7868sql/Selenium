@@ -1,0 +1,20 @@
+we go to automation testing when we want to run test faster.To avoid human errors.To save cost for larger projects.When we have run diffrent times and on diffrent browsers and multiple 
+environments.
+driver.close() closes the currentbrowser window only while driver.quit()  closes all the browser windows.
+The driver reference in webdriver allows us to run same test script on difefrent browsers
+package selenium;
+
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.WebDriver;
+public class Exercise {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+    WebDriver driver=new EdgeDriver();
+    driver.get("https://www.google.com");
+    driver.close();
+  
+	}
+
+}
